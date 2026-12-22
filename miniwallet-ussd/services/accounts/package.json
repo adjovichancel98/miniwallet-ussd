@@ -1,0 +1,13 @@
+{
+  "name": "accounts-service",
+  "version": "1.0.0",
+  "description": "Service des comptes du MiniWallet USSD",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.11.5"
+  }
+}
